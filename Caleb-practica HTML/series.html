@@ -23,37 +23,79 @@
 
     </header>
 
+    <main style="display: grid;grid-template-columns: 1fr 170px; gap: 20px; padding: 20px;">
 
-    <h1>Índice</h1>
+    <div id="catalogo">
 
-    <ol>
+    <h1 style="font-size: 24px; border-left: 4px solid darkkhaki; padding-left: 10px;">
+        Índice
+
+    </h1>
+
+    <div style="background-color: white; padding: 15px; border-radius: 8px; box-shadow: 0 2px 5px #ddd;">
+
+    <ol style="line-height: 1.8;">
         <li><a href="#dune">Dune</a></li>
         <li><a href="#matilda">Matilda</a></li>
         <li><a href="#bohemian">Bohemian rhapsody</a></li>
     </ol>
+    </div>
 
-    <h2 id="dune">Dune</h2>
+    <section style="background-color: white; padding: 16px; margin-top: 20px; border-radius: 8px; box-shadow: 0 2px 5px #ddd;">
 
-    <p>La nueva película ya está disponible</p>
+    <h2 id="dune" style="color: #38318f; font-size: 19px;">
+        Dune
+    </h2>
+
+    <p style="font-size: 13px; color: #555;">
+        La nueva película ya está disponible
+    
+    </p>
 
     <img src="imagenes/dune.jpeg"
          alt="Cartel de Dune"
-         width="160">
+         width="160"
+         style="border-radius: 5px;">
 
-    <h2 id="matilda">Matilda</h2>
+    </section>
 
-    <p>Disfruta de esta fantástica película.</p>
+    <section style="background-color: white; padding: 16px; margin-top: 20px; border-radius: 8px; box-shadow: 0 2px 5px #ddd;">
+
+    <h2 id="matilda" style="color: #38318f; font-size: 19px;">
+        Matilda
+    </h2>
+
+    <p style="font-size: 13px; color: #555;">
+        Disfruta de esta fantástica película.
+    </p>
 
     <img src="imagenes/matilda.jpg"
          alt="Cartel de Matilda"
-         width="160">
+         width="160"
+         style="border-radius: 5px;">
 
-    <h2 id="bohemian">Bohemian rhapsody</h2>
+    </section>
 
-    <p>Disfruta de la música y la carrera de Queen</p>
+    <section style="background-color: white; padding: 16px; margin-top: 20px; border-radius: 8px; box-shadow: 0 2px 5px #ddd;">
 
+    <h2 id="bohemian" style="color: #38318f; font-size: 19px;">
+        Bohemian rhapsody
+    </h2>
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/mP0VHJYFOAU?si=BY0JDYowzkhC6TGB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <p style="font-size: 13px; color: #555;">
+        Disfruta de la música y la carrera de Queen
+    </p>
+
+    <iframe
+    src="https://www.youtube.com/embed/mP0VHJYFOAU?si=BY0JDYowzkhC6TGB"
+    title="YouTube video player"
+    style="width: 100%; max-width: 700px; aspect-ratio: 16 / 9; border: none; border-radius: 5px;"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen>
+    </iframe>
+
+    </section>
 
     <h2>¿Sabías que...?</h2>
 
@@ -78,6 +120,10 @@
         <input type="submit" value="Enviar">
 
     </form>
+    
+    </div>
+
+    </main>
 
 </body>
 </html>
